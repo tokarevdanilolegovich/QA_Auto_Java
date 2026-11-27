@@ -11,6 +11,6 @@ public class Main {
         storage2.setItem("One");
 
         System.out.println(storage1.getItem());
-        System.out.println(storage2.getItem());
+        System.out.println(storage2.getItem()); 
     }
 }
