@@ -29,4 +29,14 @@ public class Task20 {
         int[] numbers = {};
         assertFalse(hasDuplicates(numbers));
     }
+    @Test
+    void testOneElementArray(){
+        int[] numbers = {1};
+        assertFalse(hasDuplicates(numbers));
+    }
+    @Test
+    void testOnlyDuplicatesArray(){
+        int[] numbers = {11,11,11,11,11,11};
+        assertTrue(hasDuplicates(numbers));
+    }
 }

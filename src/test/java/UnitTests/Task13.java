@@ -25,7 +25,20 @@ public class Task13 {
         assertFalse(isAnagram("java", "python"));
     }
     @Test
-    void testNull(){
+    void testFirstNull(){
         assertFalse(isAnagram(null,"Golang"));
+    }
+    @Test
+    void testSecondNull(){
+        assertFalse(isAnagram("Go",null));
+    }
+
+    @Test
+    void testLowerUpperCase(){
+        assertTrue(isAnagram( "liSTen", "silenT"));
+    }
+    @Test
+    void testExtraSpace(){
+        assertTrue(isAnagram( "lis ten", "s ilent"));
     }
 }

@@ -17,13 +17,10 @@ public class Task7 {
     }
 
     @ParameterizedTest
-    @ValueSource(ints ={0})
-    void testZero(int n){
-        assertEquals(1,factorial(n));
-    }
-
-    @ParameterizedTest
-    @CsvSource(value = {"1,1","5,120","7,5040"})
+    @CsvSource(value = {"1,1",
+                        "5,120",
+                         "7,5040",
+                            "0,1"})
     void testNormal(int input,int expResult){
         assertEquals(expResult,factorial(input));
     }

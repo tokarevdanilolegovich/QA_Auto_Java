@@ -33,6 +33,6 @@ public class Task9 {
     }
     @Test
     void testNull(){
-        assertThrows(NullPointerException.class,() -> countWords(null));
+        assertThrows(IllegalArgumentException.class,() -> countWords(null));
     }
 }

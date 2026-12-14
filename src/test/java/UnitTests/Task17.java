@@ -21,7 +21,7 @@ public class Task17 {
     }
 
     @ParameterizedTest
-    @ValueSource(strings = {"pass","password"})
+    @ValueSource(strings = {"pass1W","password1","Passwordd"})
     void testInvalidPassword(String password){
         assertFalse(isValidPassword(password));
     }
@@ -30,4 +30,18 @@ public class Task17 {
     void testNullPassword(){
         assertFalse(isValidPassword(null));
     }
+
+    @Test
+    void testSeven(){
+        assertFalse(isValidPassword("passw1D"));
+    }
+    @Test
+    void testEight(){
+        assertTrue(isValidPassword("passwo1D"));
+    }
+    @Test
+    void testNine(){
+        assertTrue(isValidPassword("passwor1D"));
+    }
+
 }

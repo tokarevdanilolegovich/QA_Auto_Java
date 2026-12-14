@@ -24,8 +24,8 @@ public class Task12 {
 
     @Test
     void testEqualLengthStrings(){
-        List<String> rawList = new LinkedList<>(List.of("aa", "bb", "cc"));
-        List<String> expectedList = new LinkedList<>(List.of("aa", "bb", "cc"));
+        List<String> rawList = new LinkedList<>(List.of("cc", "aa", "bb"));
+        List<String> expectedList = new LinkedList<>(List.of("cc", "aa", "bb"));
         assertEquals(expectedList,sortByLength(rawList));
     }
     @Test

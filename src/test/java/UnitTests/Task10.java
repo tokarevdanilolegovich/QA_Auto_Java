@@ -25,6 +25,6 @@ public class Task10 {
     }
     @Test
     void testNullNumber(){
-        assertThrows(NullPointerException.class,() -> isValidPhoneNumber(null));
+        assertThrows(IllegalArgumentException.class,() -> isValidPhoneNumber(null));
     }
 }

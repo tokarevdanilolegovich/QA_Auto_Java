@@ -22,7 +22,20 @@ public class Task18 {
     }
 
     @Test
-    void testZero(){
+    void testZeroFirst(){
         assertEquals(10,gcd(0,10));
+    }
+    @Test
+    void testZeroSecond(){
+        assertEquals(10,gcd(10,0));
+    }
+
+    @Test
+    void testEqualNumbers(){
+        assertEquals(36,gcd(36,36));
+    }
+    @Test
+    void testLargeNumber(){
+        assertEquals(33500,gcd(100500,335000));
     }
 }
