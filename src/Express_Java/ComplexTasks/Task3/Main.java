@@ -10,6 +10,6 @@ public class Main {
         service.addGrade(grade);
         service.addGrade(grade1);
         System.out.println(grade.getGrade());
-        System.out.println(service.averageGrade());
+        System.out.println(service.averageGrade("Java"));
     }
 }
